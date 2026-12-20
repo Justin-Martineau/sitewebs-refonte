@@ -1,0 +1,21 @@
+{
+  "name": "Cordonnerie Perreault",
+  "short_name": "Perreault",
+  "description": "Cordonnerie Perreault - Depuis 1959. Réparation artisanale de chaussures, sacs et accessoires. Savoir-faire et durabilité au Québec.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8F5",
+  "theme_color": "#3D2B1F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "lifestyle", "business"],
+  "lang": "fr-CA",
+  "dir": "ltr"
+}

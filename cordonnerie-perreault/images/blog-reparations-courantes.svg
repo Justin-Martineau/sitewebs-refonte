@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F3EFEB"/>
+  <!-- Shoe repair scene -->
+  <g fill="#3D2B1F">
+    <!-- Shoe 1 -->
+    <path d="M150 280 Q150 240 200 240 L280 240 Q320 240 320 280 L320 320 L150 320 Z" opacity="0.8"/>
+    <ellipse cx="210" cy="270" rx="50" ry="15" fill="#2A1E16"/>
+    <!-- Shoe 2 -->
+    <path d="M400 260 Q400 220 440 220 L500 220 Q540 220 540 260 L540 320 L400 320 Z" opacity="0.8"/>
+    <ellipse cx="450" cy="250" rx="45" ry="15" fill="#2A1E16"/>
+    <!-- Tools -->
+    <g stroke="#C49A6C" stroke-width="3" opacity="0.6">
+      <path d="M600 180 L600 250 M580 180 L620 180"/> <!-- Hammer -->
+      <ellipse cx="600" cy="160" rx="25" ry="15"/>
+      <path d="M650 200 L650 280 M630 200 L670 200 M650 280 L640 290 L660 290"/> <!-- Pliers -->
+      <path d="M700 220 L700 300 M690 220 L710 220"/> <!-- Awl -->
+    </g>
+    <!-- Decorative elements -->
+    <g fill="#C49A6C" opacity="0.1">
+      <circle cx="100" cy="100" r="2"/>
+      <circle cx="300" cy="80" r="3"/>
+      <circle cx="500" cy="120" r="2"/>
+      <circle cx="700" cy="80" r="3"/>
+      <circle cx="150" cy="400" r="2"/>
+      <circle cx="400" cy="420" r="3"/>
+      <circle cx="650" cy="380" r="2"/>
+    </g>
+  </g>
+  <!-- Subtle pattern overlay -->
+  <rect width="800" height="500" fill="#C49A6C" opacity="0.02"/>
+</svg>

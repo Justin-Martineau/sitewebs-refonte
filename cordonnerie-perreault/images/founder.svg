@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" fill="none">
+  <rect width="600" height="700" fill="#F3EFEB"/>
+
+  <!-- Vintage photo frame effect -->
+  <rect x="30" y="30" width="540" height="640" fill="#FAF8F5" stroke="#C49A6C" stroke-width="3" rx="8"/>
+  <rect x="50" y="50" width="500" height="600" fill="#E8DCCC" rx="4"/>
+
+  <!-- Sepia portrait silhouette -->
+  <g fill="#3D2B1F" opacity="0.85">
+    <!-- Head -->
+    <ellipse cx="300" cy="200" rx="80" ry="90"/>
+    <!-- Neck -->
+    <path d="M230 290 L220 330 L380 330 L370 290 Z"/>
+    <!-- Shoulders -->
+    <ellipse cx="300" cy="380" rx="150" ry="60"/>
+    <!-- Jacket lapels -->
+    <path d="M220 330 Q200 380 220 420"/>
+    <path d="M380 330 Q400 380 380 420"/>
+    <!-- Buttons -->
+    <circle cx="290" cy="380" r="6"/>
+    <circle cx="290" cy="420" r="6"/>
+    <circle cx="290" cy="460" r="6"/>
+  </g>
+
+  <!-- Hands working on shoe -->
+  <g fill="#3D2B1F" opacity="0.7" transform="translate(150, 480)">
+    <!-- Left hand -->
+    <ellipse cx="100" cy="100" rx="25" ry="40" transform="rotate(-20 100 100)"/>
+    <ellipse cx="85" cy="75" rx="15" ry="25" transform="rotate(-30 85 75)"/>
+    <!-- Right hand -->
+    <ellipse cx="200" cy="100" rx="25" ry="40" transform="rotate(20 200 100)"/>
+    <ellipse cx="215" cy="75" rx="15" ry="25" transform="rotate(30 215 75)"/>
+    <!-- Shoe being held -->
+    <path d="M100 140 Q100 120 130 120 L170 120 Q200 120 200 140 L200 160 L100 160 Z" fill="#2A1E16"/>
+    <ellipse cx="135" cy="150" rx="25" ry="8" fill="#3D2B1F"/>
+  </g>
+
+  <!-- Tools in background -->
+  <g stroke="#C49A6C" stroke-width="1.5" opacity="0.3">
+    <path d="M50 500 L100 550 M60 500 L50 530"/>  <!-- Hammer -->
+    <path d="M500 500 L450 550 M490 500 L500 530"/>  <!-- Hammer -->
+    <circle cx="100" cy="580" r="30"/>  <!-- Wheel -->
+    <circle cx="500" cy="580" r="30"/>
+  </g>
+
+  <!-- Decorative text area -->
+  <text x="300" y="650" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#6B5B4F" font-style="italic" opacity="0.6">
+    Rosaire Perreault • Fondateur 1959
+  </text>
+
+  <!-- Sepia tone overlay -->
+  <rect width="600" height="700" fill="#C49A6C" opacity="0.03"/>
+</svg>

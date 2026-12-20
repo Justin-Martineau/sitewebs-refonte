@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F3EFEB"/>
+  <!-- Quality shoes display -->
+  <g fill="#3D2B1F">
+    <!-- Premium shoe 1 -->
+    <path d="M180 300 Q180 240 240 240 L320 240 Q380 240 380 300 L380 340 L180 340 Z" opacity="0.9"/>
+    <ellipse cx="240" cy="290" rx="60" ry="18" fill="#2A1E16"/>
+    <path d="M210 250 Q240 220 270 250" stroke="#C49A6C" stroke-width="2" fill="none" opacity="0.5"/> <!-- Stitching detail -->
+    <!-- Premium shoe 2 -->
+    <path d="M420 300 Q420 240 480 240 L560 240 Q620 240 620 300 L620 340 L420 340 Z" opacity="0.9"/>
+    <ellipse cx="480" cy="290" rx="60" ry="18" fill="#2A1E16"/>
+    <path d="M450 250 Q480 220 510 250" stroke="#C49A6C" stroke-width="2" fill="none" opacity="0.5"/>
+    <!-- Premium shoe 3 -->
+    <path d="M580 340 Q580 280 630 280 L680 280 Q730 280 730 340 L730 380 L580 380 Z" opacity="0.8"/>
+    <ellipse cx="630" cy="330" rx="50" ry="15" fill="#2A1E16"/>
+    <!-- Leather texture lines -->
+    <g stroke="#C49A6C" stroke-width="1" opacity="0.3">
+      <path d="M200 280 Q240 260 280 280"/>
+      <path d="M440 280 Q480 260 520 280"/>
+      <path d="M600 330 Q630 310 660 330"/>
+    </g>
+    <!-- Quality badge elements -->
+    <g fill="#C49A6C" opacity="0.8">
+      <path d="M400 120 L440 200 L360 200 Z"/> <!-- Triangle -->
+      <circle cx="400" cy="160" r="20"/>
+      <text x="400" y="168" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#3D2B1F">★</text>
+    </g>
+    <!-- Decorative elements -->
+    <g fill="#C49A6C" opacity="0.1">
+      <circle cx="100" cy="100" r="2"/>
+      <circle cx="300" cy="80" r="3"/>
+      <circle cx="500" cy="120" r="2"/>
+      <circle cx="700" cy="80" r="3"/>
+      <circle cx="150" cy="400" r="2"/>
+      <circle cx="400" cy="420" r="3"/>
+      <circle cx="650" cy="380" r="2"/>
+    </g>
+  </g>
+  <!-- Subtle pattern overlay -->
+  <rect width="800" height="500" fill="#C49A6C" opacity="0.02"/>
+</svg>

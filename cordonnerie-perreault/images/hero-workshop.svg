@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F3EFEB"/>
+  <!-- Workbench -->
+  <rect x="50" y="350" width="700" height="80" fill="#3D2B1F" rx="4"/>
+  <rect x="80" y="360" width="640" height="60" fill="#2A1E16" rx="2"/>
+
+  <!-- Tools on wall -->
+  <g stroke="#C49A6C" stroke-width="2" opacity="0.6">
+    <!-- Hammer -->
+    <path d="M120 200 L120 280 M100 200 L140 200"/>
+    <ellipse cx="120" cy="180" rx="20" ry="12"/>
+    <!-- Pliers -->
+    <path d="M220 200 L220 280 M200 200 L240 200 M210 200 L210 260 M230 200 L230 260"/>
+    <!-- Awl -->
+    <path d="M320 180 L320 300 M310 180 L330 180"/>
+    <!-- Knife -->
+    <path d="M420 190 L420 290 M410 190 L430 190 M420 290 L410 300 L430 300"/>
+    <!-- Brush -->
+    <path d="M520 190 L520 290 M510 190 L530 190 M520 290 L500 310 L540 310"/>
+    <!-- Shoe last -->
+    <path d="M620 220 Q620 180 650 180 Q680 180 680 220 L680 300 Q680 320 650 320 Q620 320 620 300 Z"/>
+    <path d="M650 220 L650 280"/>
+  </g>
+
+  <!-- Shoes on bench -->
+  <g fill="#3D2B1F">
+    <!-- Left shoe -->
+    <path d="M200 350 Q200 320 230 320 L280 320 Q310 320 310 350 L310 360 L200 360 Z"/>
+    <ellipse cx="245" cy="340" rx="35" ry="10" fill="#2A1E16"/>
+    <!-- Right shoe -->
+    <path d="M450 350 Q450 320 480 320 L530 320 Q560 320 560 350 L560 360 L450 360 Z"/>
+    <ellipse cx="495" cy="340" rx="35" ry="10" fill="#2A1E16"/>
+    <!-- Boot -->
+    <path d="M600 300 Q600 260 630 260 L670 260 Q700 260 700 300 L700 360 L600 360 Z"/>
+    <path d="M630 300 L630 360" stroke="#C49A6C" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Light rays from window -->
+  <g stroke="#C49A6C" stroke-width="1" opacity="0.15">
+    <line x1="750" y1="0" x2="100" y2="600"/>
+    <line x1="780" y1="0" x2="130" y2="600"/>
+    <line x1="800" y1="50" x2="150" y2="600"/>
+  </g>
+
+  <!-- Texture dots -->
+  <g fill="#C49A6C" opacity="0.05">
+    <circle cx="100" cy="100" r="1"/>
+    <circle cx="300" cy="150" r="1.5"/>
+    <circle cx="500" cy="80" r="1"/>
+    <circle cx="700" cy="200" r="1.5"/>
+    <circle cx="150" cy="400" r="1"/>
+    <circle cx="400" cy="450" r="1.5"/>
+    <circle cx="650" cy="500" r="1"/>
+  </g>
+</svg>
